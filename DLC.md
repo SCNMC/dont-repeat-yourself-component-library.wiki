@@ -2,7 +2,16 @@
 
 Qua analyse was er voor mij niet veel nodig om dit te bouwen. Het installeren en gebruiken van de component library is vrij gemakkelijk. Het is een kwestie van installeren en importeren in je pagina. Daarom heb ik voor deze opdracht niet veel tijd besteed aan het analyseren. Ook heb ik geen ander ontwerp gebruikt omdat de componenten in de library al een vaste stijl hadden. 
 
+Wel ben ik de analysefase doorgegaan in de deeltaak building block. Hierin heb ik mijn component geanalyseerd door een morphological chart te maken. 
+
+Link: https://github.com/SCNMC/dont-repeat-yourself-component-building-block/wiki/Analyseren
+
+
 # ✏️ Ontwerpen
+
+Voor deze opdracht was een ontwerpfase niet nodig. Wel heb ik de ontwerpfase doorlopen bij het maken van mijn component. Deze heb ik beschreven in de deeltaak building block. Hierin heb ik varieties gemaakt zowel op papier als digitaal, verder heb ik een schets gemaakt op basis van atomic design en heb ik een activity diagram gemaakt met de interactie van het hamburger menu.
+
+Link: https://github.com/SCNMC/dont-repeat-yourself-component-building-block/wiki/Ontwerpen
 
 # 🔧 Bouwen
 
